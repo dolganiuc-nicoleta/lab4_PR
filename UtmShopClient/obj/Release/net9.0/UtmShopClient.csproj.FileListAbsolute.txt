@@ -1,0 +1,14 @@
+C:\Users\Admin\lab4_PR\UtmShopClient\bin\Release\net9.0\UtmShopClient.exe
+C:\Users\Admin\lab4_PR\UtmShopClient\bin\Release\net9.0\UtmShopClient.deps.json
+C:\Users\Admin\lab4_PR\UtmShopClient\bin\Release\net9.0\UtmShopClient.runtimeconfig.json
+C:\Users\Admin\lab4_PR\UtmShopClient\bin\Release\net9.0\UtmShopClient.dll
+C:\Users\Admin\lab4_PR\UtmShopClient\bin\Release\net9.0\UtmShopClient.pdb
+C:\Users\Admin\lab4_PR\UtmShopClient\obj\Release\net9.0\UtmShopClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\lab4_PR\UtmShopClient\obj\Release\net9.0\UtmShopClient.AssemblyInfoInputs.cache
+C:\Users\Admin\lab4_PR\UtmShopClient\obj\Release\net9.0\UtmShopClient.AssemblyInfo.cs
+C:\Users\Admin\lab4_PR\UtmShopClient\obj\Release\net9.0\UtmShopClient.csproj.CoreCompileInputs.cache
+C:\Users\Admin\lab4_PR\UtmShopClient\obj\Release\net9.0\UtmShopClient.dll
+C:\Users\Admin\lab4_PR\UtmShopClient\obj\Release\net9.0\refint\UtmShopClient.dll
+C:\Users\Admin\lab4_PR\UtmShopClient\obj\Release\net9.0\UtmShopClient.pdb
+C:\Users\Admin\lab4_PR\UtmShopClient\obj\Release\net9.0\UtmShopClient.genruntimeconfig.cache
+C:\Users\Admin\lab4_PR\UtmShopClient\obj\Release\net9.0\ref\UtmShopClient.dll
